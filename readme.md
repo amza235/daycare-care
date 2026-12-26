@@ -23,3 +23,10 @@ A system for managing daycare activities.
 - includes/ - Shared PHP files
 - pages/ - System pages
 - uploads/ - Uploaded files
+## Installation Guide
+
+1. Install XAMPP.
+2. Start Apache and MySQL.
+3. Import the database SQL file.
+4. Copy the project into htdocs.
+5. Open the project in your browser.
