@@ -30,3 +30,14 @@ A system for managing daycare activities.
 3. Import the database SQL file.
 4. Copy the project into htdocs.
 5. Open the project in your browser.
+
+## System Modules
+
+- Admin Management
+- Department Management
+- Doctor Management
+- Patient Management
+- Schedule Management
+
+## Project Status
+Development in progress.
